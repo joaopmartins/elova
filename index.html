@@ -362,13 +362,13 @@ footer a:hover{color:var(--on-band)}
 .mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
 .mv > div{display:grid;gap:10px;align-content:start}
 .mv-t{font-family:var(--display);font-size:clamp(22px,2.4vw,28px);line-height:1.3}
-.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px}
 .vals > div{border-top:1px solid var(--accent);padding-top:14px;display:grid;gap:6px;align-content:start}
-.vals > div:first-child{border-top:3px solid var(--band)}
-.mv .label,.vals h3{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.14em;line-height:1.3;text-transform:uppercase;color:var(--accent-text)}
+.vals-l{margin:32px 0 -8px}
+.mv .label,.vals-l,.vals h3{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:.14em;line-height:1.3;text-transform:uppercase;color:var(--accent-text)}
 .vals p{color:var(--muted);font-size:15.5px}
 @media (max-width: 980px){ .vals{grid-template-columns:repeat(2,minmax(0,1fr))} }
-@media (max-width: 620px){ .mv,.vals{grid-template-columns:1fr} }
+@media (max-width: 620px){ .mv,.vals{grid-template-columns:1fr} .vals{gap:28px} }
 
 .quote-band{background:var(--band);color:var(--on-band)}
 .quote-band > .wrap{padding-block:64px;display:grid;gap:28px}
@@ -471,6 +471,7 @@ footer a:hover{color:var(--on-band)}
           <div><p class="label" data-i18n="mL">Missão</p><p class="mv-t" data-i18n="mT">Transformar a administração de condomínios numa experiência de confiança, proximidade e eficiência, colocando as pessoas e a valorização do património no centro de cada decisão.</p></div>
           <div><p class="label" data-i18n="vL">Visão</p><p class="mv-t" data-i18n="vT">Ser uma referência na administração de condomínios, reconhecida pela excelência da gestão, pela proximidade com as pessoas e pela capacidade de criar valor e preservar o património.</p></div>
         </div>
+        <p class="label vals-l" data-i18n="valsL">Valores</p>
         <div class="vals">
           <div><h3 data-i18n="val1">Proximidade</h3><p data-i18n="val1p">Fala sempre com quem conhece o seu edifício e procura de imediato a melhor solução para cada situação.</p></div>
           <div><h3 data-i18n="v2l">Contas claras</h3><p data-i18n="v2">As contas do seu condomínio assentam numa gestão financeira responsável, criteriosa e organizada.</p></div>
@@ -590,6 +591,7 @@ const EN = {
   mL:"Mission",
   draft:"Provisional text, to be replaced",
   mvvT:"What guides us",
+  valsL:"Values",
   mvvL:"Mission, vision and values",
   cta3:"Our services",
   navFaq:"Proposal and FAQ",
