@@ -382,13 +382,15 @@ a[href^="tel:"]:hover{text-decoration:underline}
 @media (max-width: 860px){ .quote-band > .wrap{padding-block:48px} }
 @media (max-width: 520px){ .quote-card{padding:20px 16px} }
 
-.svc.big{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.svc.big{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px}
 .svc.big h3{font-size:26px}
 .svc.big p{font-size:16.5px}
 @media (max-width: 860px){ .svc.big{grid-template-columns:1fr;gap:24px} }
 .note{color:var(--muted);font-size:15px}
 .sec-head .demo-note{justify-self:start}
-.prop-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.prop-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.prop-list .pl-d{display:block;margin-top:8px;font-family:var(--body);font-size:15px;line-height:1.5;color:var(--muted)}
+@media (max-width: 1000px){ .prop-list{grid-template-columns:repeat(2,minmax(0,1fr))} }
 .prop-list li{border-top:1px solid var(--accent);padding-top:12px;font-family:var(--display);font-size:22px;line-height:1.25}
 @media (max-width: 760px){ .prop-list{grid-template-columns:1fr;gap:12px} }
 </style>
@@ -572,17 +574,17 @@ const CONFIG = {
 
 const EN = {
   faqT2:"The most common questions",
-  pr3:"Fees and budget for the financial year",
+  pr3:"Fees", pr3d:"For the fees, the location and the number of units are enough.", pr4:"Budget for the financial year", pr4d:"This needs fuller information: units, permillage shares and the previous year's accounts.",
   pr2:"The value we add",
   pr1:"What we do for the building",
-  propP:"After a meeting and, if needed, a visit to the building, we present a proposal with:",
+  propP:"We start by listening to the condominium and gathering the information we need. Then we present a proposal with:",
   propT:"A quote tailored to your building",
   propL:"Quote proposal",
   fpP:"How we prepare the proposal, the most common questions and the steps to switch managers.",
   fpT:"Before you decide",
   fpL:"Proposal and FAQ",
   legalNote:"We work with partners for legal support.",
-  spP:"One team and one point of contact for everything the building needs day to day.",
+  spP:"We like to get to know each building and the people who live in it. We look after your condominium with closeness, clear accounts and a long-term view, to protect and add value to your property.",
   spT:"What we do",
   ctT2:"Request your quote now",
   val1p:"You always speak to someone who knows your building and looks for the best solution to each situation straight away.",
@@ -676,10 +678,11 @@ const EN = {
   about2:"We manage buildings across Greater Porto and grow steadily.",
   f1:"Years of the team's experience", f2:"Where we work", f3:"Client service and chairing of owners' meetings in both languages",
   servL:"Services", servT:"What we do", servP:"Everything a building needs day to day, with a dedicated manager and a network of trusted partners.",
-  s1t:"Administrative and financial management", s1:"A dedicated manager follows the building, chairs owners' meetings in person or by video call, and carries out what is decided in the minutes.",
-  s3t:"Preserving and adding value to the property", s3:"We carry out periodic visits to your building, with a regular plan of preventive and corrective maintenance that protects the building and its value over time.",
+  s1t:"Administrative and financial management", s1:"Clear, well-organised accounts, careful financial management and a dedicated manager who chairs owners' meetings, in person or by video call, and makes sure their resolutions are carried out.",
+  sJt:"Legal support", sJ:"Legal support for the condominium is based on our collaboration with law firms, who handle each matter with rigour.",
+  s3t:"Preserving and adding value to the property", s3:"We carry out periodic visits to your building to identify its needs, with a regular plan of preventive and corrective maintenance that protects the building and increases its value over time.",
   s4t:"Flexible owners' meetings", s4:"In person or by video call, in Portuguese or English.",
-  s5t:"Partnerships and services", s5:"We coordinate trusted partners for cleaning the common areas, looking after gardens and green spaces, and the concierge service.",
+  s5t:"Partnerships and services", s5:"We coordinate trusted partners for cleaning the common areas, gardening, concierge and other services, chosen impartially and closely supervised.",
   valL:"Transparency", valT:"Clear accounts and availability", valP:"Transparency is what owners value most in a manager. It is where we put the most care.",
   v1l:"How we handle the money", v1t:"In a bank account in the condominium's name.",
   v1a:"All year round we are available to answer any question about how your building is managed.",
@@ -702,7 +705,7 @@ const EN = {
   st4t:"Handover", st4:"We collect the documents from the outgoing management company, change who can operate the bank accounts and tell the suppliers about the change.",
   qL:"Clients", qT:"What owners say",
   faqL:"FAQ", faqT:"Before you decide",
-  fq1:"How much does it cost?", fa1:"It depends on the building. After a meeting, we present a quote tailored to its needs.",
+  fq1:"How much does it cost?", fa1:"It depends on the building. Once we have gathered some information, we present a quote tailored to its needs.",
   fq2:"Can we switch managers mid-term?", fa2:"Yes. The switch is decided at an owners' meeting, and we remain available to support you throughout the process.",
   fq3:"What happens to the previous manager's records?", fa3:"The outgoing manager hands over all of the condominium's records. We validate the handover and keep an inventory of everything received.",
   fq4:"How do I follow my building's accounts?", fa4:"We are available all year round to answer any question.",
